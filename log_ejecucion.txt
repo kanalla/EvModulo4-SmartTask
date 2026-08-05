@@ -1,0 +1,69 @@
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opción: 1
+Nombre de la tarea: Comprar pan
+Tipo de tarea:
+1. Normal
+2. Urgente
+Seleccione una opción: 1
+
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opción: 1
+Nombre de la tarea: Entregar informe 
+Tipo de tarea:
+1. Normal
+2. Urgente
+Seleccione una opción: 2
+Días límite: 5
+
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opción: 2
+TAREAS ACTIVAS
+[NORMAL] ID: 1 | Comprar pan | Completado: false
+[URGENTE] ID: 2 | Entregar informe | Completado: false | Días límite: 5
+TAREAS COMPLETADAS
+
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opción: 3
+ID de la tarea: 1
+
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opción: 4
+ID de la tarea: 2
+
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opción: 2
+TAREAS ACTIVAS
+TAREAS COMPLETADAS
+[NORMAL] ID: 1 | Comprar pan | Completado: true
+
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opción: 5
+Programa finalizado.
