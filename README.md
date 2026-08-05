@@ -6,7 +6,7 @@ Para compilar las clases
 ```
 git clone https://github.com/kanalla/EvModulo4-SmartTask.git
 
-cd smarttask
+cd EvModulo4-SmartTask
 
 mvn compile
 ```
